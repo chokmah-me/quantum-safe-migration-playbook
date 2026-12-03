@@ -1,0 +1,14 @@
+name: runner-smoke
+on:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: [self-hosted, desktop]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Report runner and tree
+        run: |
+          echo "runner: $RUNNER_NAME"
+          hostname
+          ls -la
+          test -f Corpus.md && echo "Corpus.md present"
