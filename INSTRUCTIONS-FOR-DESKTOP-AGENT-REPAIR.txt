@@ -1,0 +1,41 @@
+INSTRUCTIONS FOR THE DESKTOP AGENT - bounded repair pass on DELTA-v1.3.1-DRAFT.md
+
+Context: your revised draft, merge packet, and CNSSP-15-VERIFICATION.md were verified on this side (numeral diff, line diff vs the pre-revision draft, quote checks against the published v1.3.0 files) and double-checked by a second-opinion model run (Hydrogen). The grades are locked and the draft is sound. The items below are the adjudicated repair list. Do exactly these, nothing more.
+
+DO THESE REPAIRS IN THE DRAFT
+
+1. Sec. 3 (blocking): the paragraph 18 quotation currently stands without the policy's scope. Pair it with the Section III applicability, in the same paragraph or the sentence immediately before it, using the scope wording already in Sec. 8 and the Sec. 2 Section III row: the policy applies to departments' and agencies' acquisition of cybersecurity and cybersecurity-enabled IT products that use NSA-approved public cryptographic protocols and algorithms to protect NSS, and to classified Government developments that use cryptography to protect NSS; for non-NSS it is "should consider using," not a requirement. Do not alter the paragraph 18 quotation itself.
+
+2. Sec. 5 (blocking): correct the reporting mapping. The sentence that maps the Dec 2 advisory's "track and report" action to the M-26-15 Appendix B filing layer is wrong: M-26-15 does not apply to national security systems, and the advisory addresses NSS owners, operators, and vendors. Replace that mapping with CNSSP 15 paragraph 17: the NSM-10 annual reporting requirement on quantum-vulnerable systems, which continues until CNSA 2.0 or another NSA-approved quantum-resistant algorithm is in place. Keep the other five action mappings as they are.
+
+3. Sec. 2, CNSSP 15 Section III row: the date cell "2027 (start)" misdates an applicability clause. Replace it with the policy date: cover date December 2024, signed 28 February 2025. Keep the row's text unchanged.
+
+4. Sec. 2: add the two dated paragraph 18 items the verification note quotes and the table omits, as new rows with [fact ID: assign on merge], source "CNSSP 15 primary text, read 2026-12-03":
+
+   - 2025-12-31: CNSA 1.0 algorithms are acceptable in all products through 31 December 2025 (CNSSP 15 paragraph 18).
+   - 2031-12-31: CNSA 2.0 algorithms are mandated for all protocol use by 31 December 2031, unless excepted or waived (CNSSP 15 paragraph 18).
+Do not merge these into the existing EO 14412 rows; they are a different instrument.
+
+5. Sec. 2, joint statement row (2026-12-02): add the missing [fact ID: assign on merge] marker. Keep its source line as secondary ("as quoted in multiple reports"); do not upgrade it to primary.
+
+6. Sec. 4, UK NCSC sentence: it carries no source. Either bind it to the named NCSC publication you read (title and date, in the source style used elsewhere in the draft) or delete the sentence. Do not leave it unbound, and do not restate it from memory.
+
+FIX THE CHANGE LIST (DELTA-v1.3.1-OPEN-ITEMS.txt)
+
+7. The line claiming the revised draft "kept ASCII" is false. The revision introduced the section sign (U+00A7): 7 times in the draft, 4 in the merge packet, 2 in the verification note. Correct the line to state that the section sign is used in legal citations and is the only non-ASCII character. Do NOT normalize the section signs to "Sec." - whether to keep them is an author decision, still open.
+
+LOCKED - DO NOT TOUCH
+
+- Causation stays PARTIAL-WEAK. The adopted causation sentence stays verbatim, including its quotation marks.
+- Sec. 8 stays open. The CNSSP merge is not closed by this pass.
+- The assumption-watch entry stays a bounded watch item, NO TRIP, clock to Dec 30, 2026. Do not promote AI-cryptanalysis to a named threat driver.
+- No SLH-DSA assertion of any kind.
+- "Acquisition gate" wording in unlocked prose (Sec. 1, Sec. 3 lead-in, Sec. 6 Golden 2, Sec. 8): leave as is. Whether it survives is an author decision, still open. The adopted sentence is locked regardless.
+- Second opinions are not re-run. The round is FINAL.
+- Nothing is merged into the Playbook files, minted, committed, pushed, or published. Federal_Timeline.md and Corpus.md stay untouched in this pass; the merge-time corrections to timeline lines 19 and 35 are already recorded in the merge packet and happen later, on the author's word.
+
+DELIVERABLE
+
+The repaired DELTA-v1.3.1-DRAFT.md (same filename, still DRAFT) and an updated DELTA-v1.3.1-OPEN-ITEMS.txt whose change list records repairs 1-6 individually, states the corrected ASCII line, and confirms the locked items are unchanged. Report any repair you could not make, and why, instead of working around it.
+
+When the repaired files come back, the same verification pass runs on them here: numeral diff, diff against the version I now hold, and a check that each of the six repairs landed as specified.

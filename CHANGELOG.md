@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3.1 (unreleased)
+
+Not minted. Fact IDs are not assigned.
+
+The v1.3.0 `[V]` on `Federal_Timeline.md` for "new commercial NSS must be PQC-capable" is withdrawn. That mark was not a primary-read of CNSSP 15. Paragraph 18 does not say that sentence. The 2027-01-01 row is now a primary-read of CNSSP 15 dated 2026-12-03. Line 35 no longer calls that date an acquisition gate. Golden query A2 accepts the 1 January 2027 product rule and the EO 14412 HVA dates alongside the CNSA 2.0 category dates. A4, A5, X7, and X8 are added. Proposed fact IDs §1.6, §1.7, and §1.8 remain assign-on-merge.
+
 ## v1.3.0 — October 2026
 
 The M-26-15 delta. EO 14412 (June 22, 2026) and OMB Memorandum M-26-15 (June 24, 2026) created a federal filing obligation that did not exist when v1.2.0 shipped. This release adds that filing layer; the corpus's structure and fact IDs are unchanged.

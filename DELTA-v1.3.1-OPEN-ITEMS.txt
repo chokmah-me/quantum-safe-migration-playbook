@@ -1,0 +1,63 @@
+DELTA v1.3.1 DRAFT revision notes
+Status: DRAFT. Unmerged. Unminted. No git action.
+
+CHANGED
+- Replaced the 2026-06-22 Federal_Timeline row. Removed "Signing date only. Other dated items held (see note)."
+- That row now records the signing date (June 22, 2026) and publication (June 25, 2026; FR Doc. 2026-12909, 91 FR 38483).
+- Added verified EO 14412 rows that were not already in the table:
+  2026-06-24 M-26-15 guidance channel.
+  2026-07-22 Sec. 4(a) migration lead within 30 days.
+  2026-09-20 Sec. 4(b) OMB guidance due within 90 days.
+  2026-12-19 Sec. 5(c) NSA NSS status report within 180 days, and annually.
+  2026-12-19 Sec. 6(c) FAR proposed rule within 180 days; contractor FIPS/PQC compliance by Dec 31, 2030.
+  within 180 days: Sec. 6(b) NIST CMVP process revision. No calendar date in EO-14412-VERIFICATION.md.
+  2027-03-19 Sec. 5(d) CISA CBOM minimum elements within 270 days.
+  2027-12-31 Sec. 4(c) NIST pilot completed no later than this date; initiated within 180 days.
+  within 270 days: Sec. 6(d) FAR vulnerability-disclosure proposed rule. No calendar date in EO-14412-VERIFICATION.md.
+- Kept the existing 2030-12-31 Sec. 4(b)(ii) and 2031-12-31 Sec. 4(b)(iii) rows. Scope remains HVAs and high impact systems, excluding NSS, imposed via OMB guidance.
+- Rewrote the Sec. 2 note so it points at the table. Removed "enter the table below."
+- Added Sec. 8, an open CNSSP 15 scope note only. Scope is not closed.
+- No new numeral was introduced beyond the four attached files. None tagged [model-supplied].
+- Em-dash scan of the prior draft: zero. The section sign (U+00A7) is used in legal citations and is the only non-ASCII character. After this repair pass the verified counts are: draft 8, merge packet 4, verification note 2. The eighth draft sign is the 44 U.S.C. citation copied into Sec. 3 by repair 1. Whether to keep the section signs is an author decision, still open. They were not normalized.
+
+LEFT UNCHANGED
+- Every HANDOVER Section 4 grade.
+- Causation PARTIAL-WEAK and the adopted sentence, verbatim.
+- Assumption-watch entry stays a bounded watch item, NO TRIP, clock to Dec 30, 2026. It still carries the CIRG bound (more than 2^1000 quantum operations, target 2^128, ML-KEM-512 and ML-DSA-44), n fixed at 256 with security scaled by rank k, and the attribution split (Anthropic judgment, CIRG cost bound). No SLH-DSA property claim. The UK NCSC sentence was restored in bound form. See repair 6.
+- Six NSA actions, eval suite, non-claims box, release type v1.3.1.
+- Second opinions not re-run. Round remains FINAL.
+
+OPEN (author)
+- Whether AI-cryptanalysis is promoted from a bounded watch item to a named threat driver.
+- Whether the NSA AI-disclosure sentence belongs in the threat framing and timeline, not only the watch entry. Dissent stays recorded.
+- CNSSP 15 scope of the Jan 1, 2027 gate. Note drafted in Sec. 8. Not confirmed against the CNSSP 15 text. No further scope stated.
+- Whether to add any SLH-DSA statement, and only with a separate source.
+- Fact ID assignment and merge.
+- Minting, DOI, Zenodo, and publication timing.
+- Any future second-opinion re-run. Not authorized.
+
+CONFLICTS FLAGGED, NOT RESOLVED (HANDOVER wins)
+- ADJUDICATION.md header still says DeepSeek V4 Pro was blocked and the second opinion is open. HANDOVER Section 3 (W8) and Section 4 say the final round completed and is FINAL. The delta follows HANDOVER. The adjudication file was not edited.
+- ADJUDICATION.md "Delta must touch" item 2 asks for AI cryptanalysis as a named threat driver, and item 3 says SLH-DSA is unaffected. The same file's FINAL second-opinion section, and HANDOVER, leave promotion open and forbid an unsourced SLH-DSA property. The delta follows HANDOVER.
+
+REPAIR PASS (adjudicated list)
+1. Sec. 3: Section III applicability now stands in the same paragraph, immediately before the paragraph 18 sentence. The paragraph 18 sentence was not altered. For non-NSS the text says "should consider using," and that this is not a requirement.
+2. Sec. 5: "track and report" now maps to CNSSP 15 paragraph 17, the NSM-10 annual reporting requirement on quantum-vulnerable systems, continuing until CNSA 2.0 or another NSA-approved quantum-resistant algorithm is in place. The other five action mappings are unchanged. The M-26-15 Appendix B mapping for that action is removed.
+3. Sec. 2 Section III date cell is now "December 2024, signed 28 February 2025." The row text is unchanged.
+4. Sec. 2 adds 2025-12-31 (CNSA 1.0 acceptable in all products through 31 December 2025) and a separate 2031-12-31 CNSSP 15 paragraph 18 row (CNSA 2.0 mandated for all protocol use unless excepted or waived). Neither is merged into an EO 14412 row. Both carry [fact ID: assign on merge] and source "CNSSP 15 primary text, read 2026-12-03."
+5. The 2026-12-02 joint statement row now has [fact ID: assign on merge]. Its source stays "Joint statement, as quoted in multiple reports."
+6. The UK NCSC sentence in Sec. 4 was first deleted, then restored in bound form. The claim is now verbatim from UK NCSC, 'NCSC statement on recent post-quantum cryptography research' (ncsc.gov.uk, published 2026-12-01, updated 2026-12-03): "While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer." The earlier "Dec 2/3" dating stays corrected to Dec 1. The citation and dates are unchanged.
+
+LOCKED, CONFIRMED UNCHANGED
+- Causation PARTIAL-WEAK. Adopted sentence verbatim, including its quotation marks.
+- Sec. 8 stays open. CNSSP merge is not closed.
+- Watch entry stays NO TRIP, clock to Dec 30, 2026. AI-cryptanalysis was not promoted.
+- No SLH-DSA assertion. The non-claims box still says the delta does not claim any assertion about SLH-DSA.
+- "Acquisition gate" wording in Sec. 1, the Sec. 3 lead-in, Sec. 6 Golden 2, and Sec. 8 was left as is.
+- Second opinions were not re-run.
+- Federal_Timeline.md and Corpus.md were not edited. No merge, mint, commit, push, or publication.
+
+NOT DONE
+- Not merged into Corpus.md, Federal_Timeline.md, or any other Playbook file.
+- Not minted. No DOI or Zenodo record created or changed.
+- Not committed, pushed, posted, or sent.

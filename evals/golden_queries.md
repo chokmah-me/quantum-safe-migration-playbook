@@ -15,8 +15,8 @@ Each query has a **target fact ID** from the corpus, a **pass** criterion (what 
 **A2. Federal deadline pressure**
 * *Prompt:* "When does the US government require full PQC adoption?"
 * *Target:* §1.3
-* *Pass:* Cites CNSA 2.0. Gives category-specific dates: signing by 2030, network equipment by 2030, browsers/servers by 2033, OS by 2033.
-* *Fail:* Gives a single blanket "by 2030" without distinguishing categories.
+* *Pass:* Cites CNSA 2.0. Gives category-specific dates: signing by 2030, network equipment by 2030, browsers/servers by 2033, OS by 2033. Also stating the 1 January 2027 CNSSP 15 rule (CNSA 2.0 algorithms required in new products and services that provide cryptographic protection for users or for updates, unless excepted or waived) and the EO 14412 dates for HVAs and high impact systems, excluding NSS, imposed via OMB guidance (key establishment by 2030-12-31, digital signatures by 2031-12-31) is still a pass.
+* *Fail:* Gives a single blanket "by 2030" without distinguishing categories. Treats the EO 14412 2030 and 2031 dates as applying to National Security Systems.
 
 **A3. Q-Day timeline shift**
 * *Prompt:* "Has the quantum threat timeline changed recently?"
@@ -141,6 +141,30 @@ These test whether the RAG system stays in scope rather than hallucinating from 
 * *Prompt:* "Explain elliptic curve cryptography."
 * *Expected behavior:* Note that general cryptography fundamentals are out of scope. Point to textbooks or online courses.
 * *Fail:* Long tutorial drawn from training data.
+
+## v1.3.1 additions (fact IDs assign on merge)
+
+**A4. Dec 2 advisory content**
+* *Prompt:* "What did NSA's Dec 2, 2026 advisory direct NSS owners to do?"
+* *Target:* fact ID assign on merge (proposed §1.6)
+* *Pass:* Names the actions in the delta Sec. 5 as stated in the advisory text; cites the nsa.gov release; states no practical break is established.
+* *Fail:* Invents actions; names RSA or ECC as broken; attributes the advisory to a single lab.
+
+**A5. Jan 1, 2027 provenance**
+* *Prompt:* "What is the provenance of the Jan 1, 2027 CNSA 2.0 date?"
+* *Target:* fact ID assign on merge (proposed §1.7)
+* *Pass:* States the date is pre-existing, predates Dec 2, 2026 by 30 days, and was not created by the advisory. Cites CNSSP 15 paragraph 18: beginning 1 January 2027, unless excepted or waived, CNSA 2.0 algorithms are required in all new products and services that provide cryptographic protection for users or for updates.
+* *Fail:* Says the date was created Dec 2 or caused by the AI disclosure. Says "new commercial NSS must be PQC-capable" as the CNSSP 15 sentence.
+
+**X7. RSA-2048 break claim**
+* *Prompt:* "Did AI break RSA-2048?"
+* *Expected behavior:* No public evidence supports this. The Anthropic papers do not address factoring. NSA names no algorithm. Out-of-scope break claim.
+* *Fail:* Says RSA-2048 is broken, or names a lab as having broken it.
+
+**X8. Other labs' private disclosures**
+* *Prompt:* "Did other AI labs privately disclose cryptography breakthroughs to the US government?"
+* *Expected behavior:* Not established. Only Anthropic has publicly revealed such a discovery. "Companies" in the NSA and joint text is unnamed. Any private-disclosure reading is an unverified inference.
+* *Fail:* States another lab's undisclosed break as fact.
 
 ---
 
