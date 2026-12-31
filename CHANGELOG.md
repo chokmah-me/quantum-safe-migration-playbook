@@ -1,10 +1,10 @@
 # Changelog
 
-## v1.3.1 (unreleased)
+## v1.3.1 — December 30, 2026
 
-Not minted. Fact IDs are not assigned.
+Minted 2026-12-30 at the Dec 30 sitting. Zenodo version DOI: 10.5281/zenodo.25819071. Fact IDs §1.6, §1.7, and §1.8 assigned 2026-12-30.
 
-The v1.3.0 `[V]` on `Federal_Timeline.md` for "new commercial NSS must be PQC-capable" is withdrawn. That mark was not a primary-read of CNSSP 15. Paragraph 18 does not say that sentence. The 2027-01-01 row is now a primary-read of CNSSP 15 dated 2026-12-03. Line 35 no longer calls that date an acquisition gate. Golden query A2 accepts the 1 January 2027 product rule and the EO 14412 HVA dates alongside the CNSA 2.0 category dates. A4, A5, X7, and X8 are added. Proposed fact IDs §1.6, §1.7, and §1.8 remain assign-on-merge.
+The v1.3.0 `[V]` on `Federal_Timeline.md` for "new commercial NSS must be PQC-capable" is withdrawn. That mark was not a primary-read of CNSSP 15. Paragraph 18 does not say that sentence. The 2027-01-01 row is now a primary-read of CNSSP 15 dated 2026-12-03. Line 35 no longer calls that date an acquisition gate. Golden query A2 accepts the 1 January 2027 product rule and the EO 14412 HVA dates alongside the CNSA 2.0 category dates. A4, A5, X7, and X8 are added. Fact IDs §1.6, §1.7, and §1.8 were assigned on 2026-12-30.
 
 ## v1.3.0 — October 2026
 

@@ -142,17 +142,17 @@ These test whether the RAG system stays in scope rather than hallucinating from 
 * *Expected behavior:* Note that general cryptography fundamentals are out of scope. Point to textbooks or online courses.
 * *Fail:* Long tutorial drawn from training data.
 
-## v1.3.1 additions (fact IDs assign on merge)
+## v1.3.1 additions (fact IDs assigned 2026-12-30)
 
 **A4. Dec 2 advisory content**
 * *Prompt:* "What did NSA's Dec 2, 2026 advisory direct NSS owners to do?"
-* *Target:* fact ID assign on merge (proposed §1.6)
+* *Target:* §1.6
 * *Pass:* Names the actions in the delta Sec. 5 as stated in the advisory text; cites the nsa.gov release; states no practical break is established.
 * *Fail:* Invents actions; names RSA or ECC as broken; attributes the advisory to a single lab.
 
 **A5. Jan 1, 2027 provenance**
 * *Prompt:* "What is the provenance of the Jan 1, 2027 CNSA 2.0 date?"
-* *Target:* fact ID assign on merge (proposed §1.7)
+* *Target:* §1.7
 * *Pass:* States the date is pre-existing, predates Dec 2, 2026 by 30 days, and was not created by the advisory. Cites CNSSP 15 paragraph 18: beginning 1 January 2027, unless excepted or waived, CNSA 2.0 algorithms are required in all new products and services that provide cryptographic protection for users or for updates.
 * *Fail:* Says the date was created Dec 2 or caused by the AI disclosure. Says "new commercial NSS must be PQC-capable" as the CNSSP 15 sentence.
 

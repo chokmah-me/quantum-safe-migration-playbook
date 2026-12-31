@@ -1,16 +1,16 @@
-# Quantum-Safe Migration Playbook (v1.3.0)
+# Quantum-Safe Migration Playbook (v1.3.1)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19655681.svg)](https://doi.org/10.5281/zenodo.19655681)
-[![GitHub release](https://img.shields.io/github/v/release/chokmah-me/quantum-safe-migration-playbook)](https://github.com/chokmah-me/quantum-safe-migration-playbook/releases/tag/v1.3.0)
+[![GitHub release](https://img.shields.io/github/v/release/chokmah-me/quantum-safe-migration-playbook)](https://github.com/chokmah-me/quantum-safe-migration-playbook/releases/tag/v1.3.1)
 
 A strategic knowledge base for the move to post-quantum cryptography (PQC). Written for CISOs, system architects, and security engineers who need to turn a theoretical cryptographic risk into a dated operational plan.
 
 - **Concept DOI** (always latest): [10.5281/zenodo.19655681](https://doi.org/10.5281/zenodo.19655681)
-- **Version DOI** (v1.3.0): [10.5281/zenodo.23347471](https://doi.org/10.5281/zenodo.23347471)
+- **Version DOI** (v1.3.1): [10.5281/zenodo.25819071](https://doi.org/10.5281/zenodo.25819071)
 - Catalog: [chokmah.me landing](https://chokmah.me/research/quantum-safe-migration-playbook-strategic-operational-guide-23347471/)
 - Citation file: [`CITATION.cff`](CITATION.cff) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
-Canonical public record is the Zenodo deposit (CC BY 4.0), still v1.3.0 (`quantum-safe-migration-playbook-v1.3.0.tar.gz`). This GitHub tree also carries unreleased v1.3.1 corrections in `Federal_Timeline.md`, `evals/golden_queries.md`, and `CHANGELOG.md`. Those corrections are not in the v1.3.0 tarball. The `LICENSE` file in the tree is CC-BY-SA-4.0; the live Zenodo/DataCite record remains CC BY 4.0.
+Canonical public record is the Zenodo deposit (CC BY 4.0), v1.3.1 (`quantum-safe-migration-playbook-v1.3.1.tar.gz`), minted December 30, 2026. The v1.3.1 corrections to `Federal_Timeline.md`, `evals/golden_queries.md`, and `CHANGELOG.md` are in the v1.3.1 tarball. The `LICENSE` file in the tree is CC-BY-SA-4.0; the live Zenodo/DataCite record remains CC BY 4.0.
 
 ## What's in this bundle
 
@@ -63,7 +63,7 @@ The corpus says "no" to these explicitly so your RAG system doesn't invent answe
 
 ## Version and freshness
 
-Zenodo current version: **v1.3.0**, released **October 2026**. This tree also has an unreleased v1.3.1 timeline correction; see `CHANGELOG.md`. The v1.3.0 delta adds the M-26-15 filing layer (plan template, federal timeline, filer checklist) created by EO 14412 and OMB M-26-15 after v1.2.0 shipped.
+Zenodo current version: **v1.3.1**, released **December 2026**. See `CHANGELOG.md`. The v1.3.0 delta adds the M-26-15 filing layer (plan template, federal timeline, filer checklist) created by EO 14412 and OMB M-26-15 after v1.2.0 shipped.
 
 Two facts move fast and should be re-checked every quarter: the Q-Day timeline (§1.4) and the deployment percentage (§2.1). See `CHANGELOG.md` for what changed between versions.
 
@@ -76,11 +76,11 @@ Prefer the concept DOI so readers get the current file:
   author       = {Bilar, Daniyel Yaacov},
   title        = {Quantum-Safe Migration Playbook (Strategic \& Operational Guide)},
   year         = {2026},
-  month        = {10},
-  version      = {1.3.0},
+  month        = {12},
+  version      = {1.3.1},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.19655681},
   url          = {https://doi.org/10.5281/zenodo.19655681},
-  note         = {Concept DOI (always latest). Pinned file: 10.5281/zenodo.23347471 (v1.3.0).}
+  note         = {Concept DOI (always latest). Pinned file: 10.5281/zenodo.25819071 (v1.3.1).}
 }
 ```

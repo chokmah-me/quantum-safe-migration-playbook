@@ -1,6 +1,6 @@
 # Quantum-Safe Migration Playbook: Corpus
 
-> **Version:** 1.3.0 · **Last reviewed:** October 2026
+> **Version:** 1.3.1 · **Last reviewed:** December 2026
 > **Purpose:** Retrieval-augmented knowledge base for advising on Post-Quantum Cryptography (PQC) migration.
 > **How to read fact IDs:** `§N.M` = section N, fact M. Use these IDs when citing in answers.
 
@@ -32,6 +32,12 @@ If a question falls outside scope, say so and suggest where the user should look
 **§1.4** Q-Day estimates have shortened materially in 2025–2026. Neutral-atom architectures and improved error correction cut the qubit count needed to break P-256 to roughly ten thousand. Cloudflare now targets **2029** for full internal PQ readiness (down from typical 2035+ industry estimates a year earlier). Plan for compressed timelines.
 
 **§1.5** Strategic goal: move from reactive patching to **preventive engineering**. Success is defined as continued normality (no outages, no headlines) through the transition. See also §8.
+
+**§1.6** On December 2, 2026, NSA issued a press release and advisory, "Immediate Actions to Push Toward Post-Quantum" (reported as PP-26-4956), directing NSS owners, operators, and vendors to "immediately accelerate" the PQC transition. Its six actions: inventory (including firmware validation); prioritize quantum-resistant firmware signatures and hardware roots of trust; specify CNSA 2.0 in acquisitions; transition plans for fielded equipment; crypto agility; and track and report quantum-vulnerable systems. A joint NSA, CISA, ONCD statement the same day assessed that recent SI advances "do not present an immediate and widespread threat" to current cryptography. No practical break of ML-KEM, ML-DSA, or RSA is established. See §1.7, §1.8.
+
+**§1.7** CNSSP 15 paragraph 18 (cover December 2024, signed 28 February 2025): beginning 1 January 2027, unless excepted on nsa.gov, in a protection profile, in a capabilities package, or by waiver, CNSA 2.0 algorithms are required in all new products and services that provide cryptographic protection for users or for updates. CNSA 1.0 algorithms are acceptable in all products through 31 December 2025. Equipment and services which cannot or will not be updated must be phased out and replaced by 31 December 2030, barring that exception or waiver. CNSA 2.0 algorithms are mandated for all protocol use by 31 December 2031, unless excepted or waived. Paragraph 18 does not use the words "acquisition gate" or "commercial NSS." The Jan 1, 2027 date predates the Dec 2, 2026 advisory (§1.6) by 30 days.
+
+**§1.8** EO 14412 Sec. 4(b), imposed via OMB guidance: agencies must transition high-value assets and high impact systems to PQC for key establishment by December 31, 2030 and for digital signatures by December 31, 2031. National Security Systems are excluded from Sec. 4(b); they follow the CNSSP 15 track (§1.7). Sec. 4(b) directs OMB, within 90 days of the order, to issue the guidance requiring the inventory review, the two transitions, and a plan. The order does not impose the 2030 and 2031 dates directly, and Sec. 4(b) does not name M-26-15.
 
 *Cross-ref:* §3 (why long-life secrets make timing urgent), §9 (how to push vendors on dates).
 
