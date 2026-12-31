@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.2 — December 31, 2026
+
+Minted 2026-12-31 as a fast-follow to v1.3.1. Zenodo version DOI: 10.5281/zenodo.25827676. Fact ID §1.9 assigned 2026-12-30: the Dec 30, 2026 USG Follow-Up Joint Statement on Post Quantum Cryptography (ODNI, ONCD, NSA, CISA, NIST), carried in Corpus §1 as a government-view fact, with its timeline row and provenance entry. A golden eval query (A6) for §1.9 is added, unscored. No algorithm recommendation changed. CITATION.cff abstract fact-ID count corrected to 46 (it said 42, stale since the v1.3.0 count; the corpus held 45 at v1.3.1). CITATION.cff author given-names corrected to Daniyel Yaacov, matching the Zenodo record. Ship lines updated in Federal_Timeline.md, AI_USE_STATEMENT.md, and AGENTS.md. A zenodo-v1.3.2-metadata.json snapshot, built from the published v1.3.1 record, is added.
+
 ## v1.3.1 — December 30, 2026
 
 Minted 2026-12-30 at the Dec 30 sitting. Zenodo version DOI: 10.5281/zenodo.25819071. Fact IDs §1.6, §1.7, and §1.8 assigned 2026-12-30.

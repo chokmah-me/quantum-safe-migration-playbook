@@ -1,0 +1,21 @@
+DELTA v1.3.2 revision notes
+Status: EXECUTED at the v1.3.2 mint, 2026-12-31. Zenodo version DOI: 10.5281/zenodo.25827676.
+
+CHANGED
+- Fact §1.9 added to Corpus §1 with provenance bullet; Federal_Timeline row 2026-12-30 added; golden query A6 added unscored.
+- CITATION.cff count corrected 42 to 46; given-names corrected to Daniyel Yaacov (decision line D1, default fix).
+- Ship lines moved to v1.3.2 in Federal_Timeline.md, AI_USE_STATEMENT.md, AGENTS.md.
+- ZENODO.md related table gained the four cites rows from the live record.
+- zenodo-v1.3.2-metadata.json created from the published 25819071 record.
+
+LEFT UNCHANGED
+- Filer_Checklist.md and Plan_Template.md ship lines (decision line D3: provenance, not version lines).
+- The pass bar in evals/golden_queries.md.
+- Every DELTA-v1.3.1 file and CNSSP-15-VERIFICATION.md.
+- LICENSE (CC-BY-SA-4.0); Zenodo license CC BY 4.0.
+
+OPEN (author)
+- The §5 and §6 review of the §1.9 triage tiers (v1.4).
+- The four Dec 2 advisory gaps (v1.4).
+- The Chrome P-256 queue item renumber to §1.10, in the planning note outside this repo.
+- Zenodo history notes (the three v1.3.0 dates notes) are not restorable by API; they remain on record 23347471. Web-UI step for the author if wanted.

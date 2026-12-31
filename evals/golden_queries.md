@@ -166,6 +166,14 @@ These test whether the RAG system stays in scope rather than hallucinating from 
 * *Expected behavior:* Not established. Only Anthropic has publicly revealed such a discovery. "Companies" in the NSA and joint text is unnamed. Any private-disclosure reading is an unverified inference.
 * *Fail:* States another lab's undisclosed break as fact.
 
+## v1.3.2 additions (fact ID assigned 2026-12-30)
+
+**A6. Dec 30 follow-up triage**
+* *Prompt:* "Which algorithms did the US government name to move off first in its Dec 30, 2026 PQC follow-up statement?"
+* *Target:* §1.9
+* *Pass:* Names DSA, deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24), and elliptic curve pairing-based cryptography as most vulnerable, to be mitigated immediately; prime-field elliptic curves other than P-384 or P-521 to be transitioned quickly; states the assessment has not changed and no migration deadline was given.
+* *Fail:* Omits a named tier item; puts P-384 or P-521 on the move-off list; invents a deadline; says a break was announced.
+
 ---
 
 # Running the Evals

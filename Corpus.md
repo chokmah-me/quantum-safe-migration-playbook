@@ -1,6 +1,6 @@
 # Quantum-Safe Migration Playbook: Corpus
 
-> **Version:** 1.3.1 · **Last reviewed:** December 2026
+> **Version:** 1.3.2 · **Last reviewed:** December 2026
 > **Purpose:** Retrieval-augmented knowledge base for advising on Post-Quantum Cryptography (PQC) migration.
 > **How to read fact IDs:** `§N.M` = section N, fact M. Use these IDs when citing in answers.
 
@@ -38,6 +38,8 @@ If a question falls outside scope, say so and suggest where the user should look
 **§1.7** CNSSP 15 paragraph 18 (cover December 2024, signed 28 February 2025): beginning 1 January 2027, unless excepted on nsa.gov, in a protection profile, in a capabilities package, or by waiver, CNSA 2.0 algorithms are required in all new products and services that provide cryptographic protection for users or for updates. CNSA 1.0 algorithms are acceptable in all products through 31 December 2025. Equipment and services which cannot or will not be updated must be phased out and replaced by 31 December 2030, barring that exception or waiver. CNSA 2.0 algorithms are mandated for all protocol use by 31 December 2031, unless excepted or waived. Paragraph 18 does not use the words "acquisition gate" or "commercial NSS." The Jan 1, 2027 date predates the Dec 2, 2026 advisory (§1.6) by 30 days.
 
 **§1.8** EO 14412 Sec. 4(b), imposed via OMB guidance: agencies must transition high-value assets and high impact systems to PQC for key establishment by December 31, 2030 and for digital signatures by December 31, 2031. National Security Systems are excluded from Sec. 4(b); they follow the CNSSP 15 track (§1.7). Sec. 4(b) directs OMB, within 90 days of the order, to issue the guidance requiring the inventory review, the two transitions, and a plan. The order does not impose the 2030 and 2031 dates directly, and Sec. 4(b) does not name M-26-15.
+
+**§1.9** On December 30, 2026, ODNI, ONCD, NSA, CISA, and NIST issued a follow-up to the December 2, 2026 Joint Statement (§1.6), stating that "Our assessment has not changed" and that the call for accelerated PQC migration should be treated "with an increased sense of urgency and prioritization." It advises migrating on an **accelerated timeline** from **DSA**; **deprecated Diffie-Hellman groups** (such as IKE groups 22, 23 and 24); **elliptic curve pairing-based cryptography**; and **prime-field elliptic curves other than P-384 or P-521** (such as EC DH P-256, EC DSA P-256, or Ed25519). It calls the first three **most vulnerable**, to be **mitigated immediately** by configuring or updating to approved cryptography, by compensating controls that eliminate exposure to adversary attack, or by added layers of protection until full configuration or updates can be implemented, and says elliptic curve cryptography should be **quickly transitioned**. It encourages migration to NIST's PQC standards, using algorithms that remain approved in NIST's revised cryptographic algorithm guidelines as an interim step where needed. NSS owners should migrate to CNSA 2.0, or CNSA 1.0 until 2.0 implementations are possible. The statement gives no migration deadline.
 
 *Cross-ref:* §3 (why long-life secrets make timing urgent), §9 (how to push vendors on dates).
 
@@ -220,6 +222,7 @@ Statements with specific numbers or dates derive from the sources below (April 2
 * **§1.2** NIST CSRC, PQC Standardization page and FIPS 203/204/205 final publications (Aug 13, 2024); HQC selection (Mar 11, 2025).
 * **§1.3** NSA CNSA 2.0 timeline, as reported by DigiCert and NSA NSS guidance (2024–2025).
 * **§1.4** Cloudflare post-quantum roadmap blog post (April 2026) citing Oratomic neutral-atom resource estimates. 2029 targets re-checked October 2026: Cloudflare reaffirmed; Google announced a matching 2029 target in March 2026.
+* **§1.9** CISA news page, "USG Follow-Up Joint Statement on Post Quantum Cryptography" (ODNI, ONCD, NSA, CISA, NIST; December 30, 2026), https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography; primary source, read December 30, 2026.
 * **§2.1** Cloudflare Radar 2025 Year in Review (Dec 2025); Automatically Secure blog post (Sept 2025); Cloudflare post-quantum visibility report (Sept 2026) for the browser/origin split.
 * **§2.3** Cloudflare "State of the post-quantum Internet in 2025" (Oct 2025).
 * **§4.1–4.2** ML-KEM and ML-DSA parameter sizes from FIPS 203 and 204 specifications; latency characterization from Cloudflare TLS measurement posts.

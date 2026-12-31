@@ -1,6 +1,6 @@
 # Federal PQC Timeline — one-pager
 
-*Ships with the Quantum-Safe Migration Playbook v1.3.0 (October 2026).
+*Ships with the Quantum-Safe Migration Playbook v1.3.2 (December 2026).
 Compiled 2026-10-13. Rows marked "[V] primary-read" were verified against
 the primary document text on 2026-10-13 (the M-26-15 memorandum; EO 14412
 full text), except the 2027-01-01 row, re-read 2026-12-03 against CNSSP 15.
@@ -17,6 +17,7 @@ Remaining rows are multi-source verified.*
 | 2026-10-06 | GAO-27-108740 released: **none of 24 CFO Act agencies** fully addressed inventory, funding, or testing; only one completed inventory; none tested PQC | [V] |
 | **2026-10-22** | **Agency PQC migration plans due to OMB + ONCD** (120 days from M-26-15). Plans must describe inventory methods, migration milestones, funding and personnel needs | [V] primary-read + arithmetic 2026-10-13 |
 | 2026-12-19 | FAR Council proposed rule due — would require covered contractors to comply with NIST FIPS incl. PQC by 2030-12-31 | [V] primary-read (EO §6(c), 180 days) 2026-10-13 |
+| 2026-12-30 | USG Follow-Up Joint Statement on Post Quantum Cryptography (ODNI, ONCD, NSA, CISA, NIST): accelerated PQC migration from DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 or P-521; the first three named most vulnerable, to be mitigated immediately, elliptic curve cryptography to be quickly transitioned; assessment unchanged; no migration deadline given | [V] primary-read 2026-12-30; fact ID §1.9 |
 | 2027-01-01 | CNSSP 15 paragraph 18: beginning 1 January 2027, unless excepted on nsa.gov, in a protection profile, in a capabilities package, or by waiver, CNSA 2.0 algorithms are required in all new products and services that provide cryptographic protection for users or for updates | [V] primary-read 2026-12-03; v1.3.0 [V] withdrawn; fact ID §1.7 |
 | 2027-03-19 | CISA + NIST CBOM minimum-elements guidance due (270 days after EO 14412) | [V] primary-read (EO §5(d)) + arithmetic 2026-10-13 |
 | 2027-12-31 | NIST PQC migration pilot on its own systems complete | [V] primary-read (EO §4(c)) 2026-10-13 |

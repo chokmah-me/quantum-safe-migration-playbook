@@ -1,0 +1,125 @@
+{
+  "_built_from": "published record 25819071, read 2026-12-31",
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "technicalnote",
+    "title": "Quantum-Safe Migration Playbook (Strategic & Operational Guide)",
+    "version": "1.3.2",
+    "publication_date": "2026-12-31",
+    "creators": [
+      {
+        "name": "Bilar, Daniyel Yaacov",
+        "affiliation": "Chokmah LLC",
+        "orcid": "0000-0002-9040-6914"
+      }
+    ],
+    "description": "<p><strong>1. Artifact claim.</strong> This deposit is the v1.3.2 text bundle of the <em>Quantum-Safe Migration Playbook (Strategic &amp; Operational Guide)</em>: a Type D strategic knowledge base for operational post-quantum cryptography (PQC) migration. Ten corpus sections, 46 stable fact IDs (<code>§N.M</code>), a retrieval-eval suite, a runtime integration prompt, and (new) an M-26-15 federal filing layer. Prefer concept DOI <a href=\"https://doi.org/10.5281/zenodo.19655681\">10.5281/zenodo.19655681</a> for always-latest. This record pins v1.3.2.</p><p><strong>2. Problem / scientific context.</strong> Public-key cryptography that protects long-lived secrets is already on a harvest-now-decrypt-later clock. NIST finalized FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA) on 13 August 2024; HQC was selected 11 March 2025 as a backup KEM; FIPS 206 (FN-DSA / FALCON) is in development with no public draft as of October 2026. NSA CNSA 2.0 sets category floors (software/firmware signing and network equipment 2030; browsers, servers, cloud, and operating systems 2033). EO 14412 (22 June 2026) and OMB M-26-15 (24 June 2026) add a binding civilian-agency filing obligation: initial PQC migration plans to OMB and ONCD by 22 October 2026. The operational claim of the playbook is that four risk categories jointly determine whether a migration succeeds: hardware (HSMs, bootloaders, proprietary ASICs), handshake weight, vendor verification, and cryptographic discovery (CBOM).</p><p><strong>3. Contents.</strong> Tarball <code>quantum-safe-migration-playbook-v1.3.2.tar.gz</code>. Inside: <code>Corpus.md</code> (fact-indexed source of truth); <code>Plan_Template.md</code>, <code>Federal_Timeline.md</code>, <code>Filer_Checklist.md</code> (M-26-15 Appendix B filing layer, new in v1.3.0); <code>INTEGRATION.md</code> (RAG system prompt and ingestion); <code>evals/golden_queries.md</code> (17 golden queries (A1–A5, B1–B2, C1–C2, D1–D3, E1–E2, F1–F3) plus 8 distractors (X1–X8)); <code>README.md</code>, <code>CHANGELOG.md</code>, <code>LICENSE</code>, <code>CITATION.cff</code>, <code>AI_USE_STATEMENT.md</code>. No PDF in this version. GitHub companion: <a href=\"https://github.com/chokmah-me/quantum-safe-migration-playbook\">https://github.com/chokmah-me/quantum-safe-migration-playbook</a> (tag v1.3.2). No OSF node.</p><p><strong>4. How to use.</strong> Human readers start at <code>README.md</code> and the corpus. Federal filers start at <code>Filer_Checklist.md</code>, write in <code>Plan_Template.md</code>, and check dates against <code>Federal_Timeline.md</code> (rows marked primary-read were checked against EO 14412 and M-26-15 full text on 2026-10-13). RAG operators load <code>Corpus.md</code> (~5K tokens; fits in system context at ≥8K windows) with the prompt in <code>INTEGRATION.md</code>, then run <code>evals/golden_queries.md</code> before production use. A healthy runtime passes ≥90% of A–F and correctly declines ≥5/6 of X.</p><p><strong>5. Relation to other records.</strong> Concept <a href=\"https://doi.org/10.5281/zenodo.19655681\">10.5281/zenodo.19655681</a>. This version supersedes v1.3.1 <a href=\"https://doi.org/10.5281/zenodo.25819071\">10.5281/zenodo.25819071</a>, v1.3.0 <a href=\"https://doi.org/10.5281/zenodo.23347471\">10.5281/zenodo.23347471</a>, and v1.2.0 <a href=\"https://doi.org/10.5281/zenodo.19655682\">10.5281/zenodo.19655682</a> and obsoletes v1.0.0 <a href=\"https://doi.org/10.5281/zenodo.17808128\">10.5281/zenodo.17808128</a>. Catalog: <a href=\"https://chokmah.me/research/quantum-safe-migration-playbook-strategic-operational-guide-25827676/\">chokmah.me</a>. No software concept; this is the text bundle.</p><p><strong>6. Limitations / non-claims.</strong> Out of scope by the corpus Scope block: quantum physics and error correction; QKD and quantum networks; named vendor product recommendations; legal or regulatory interpretation for a specific jurisdiction; exact Q-Day calendar dates. §1.4 reports compressed industry targets (Cloudflare and Google 2029 internal full-PQ readiness) and a lower qubit-count estimate to break P-256; it does not predict Q-Day. §2.1 Cloudflare shares (~70% of browser-generated traffic on PQ hybrid key agreement; ~15% of origins as of September 2026) are one operator's visibility, not a census of the whole internet. Hybrid certificate format at the CA/Browser Forum is unfinished. FIPS 206 is unpublished. M-26-15 does not cover national security systems (NSPM-12 / CNSA 2.0 track). NIST IR 8547 is cited as an initial public draft. The October 22, 2026 filing date is arithmetic from M-26-15 (120 days from 24 June 2026); agencies must confirm against the memo they received.</p><p><strong>7. Prior version (v1.3.0, 2026-10-13).</strong> Adds the federal filing layer created after v1.2.0 shipped: agency plan template (one section per M-26-15 Appendix B element, plus funding/personnel scaffold), federal timeline one-pager, and filer checklist for 22 October 2026. Corpus fact IDs are unchanged. §2.1 updated from December 2025 (~52% human-initiated) to September 2026 (~70% browser-generated / ~15% origins). §1.2 pins FIPS 206 as still in development. §1.4 2029 targets re-checked (Cloudflare reaffirmed; Google matching target March 2026). New-document conventions: IR 8547 as IPD; TLS 1.3 as RFC 9846; NSS under NSPM-12. README bundle table filename corrected to <code>Corpus.md</code>.</p><p><strong>8. Citation.</strong> Prefer concept DOI 10.5281/zenodo.19655681 for always-latest. Pin this tarball with version DOI 10.5281/zenodo.25827676. License on the Zenodo record is CC BY 4.0 (parent concept). Catalog after mint should advertise concept + this version.</p><p>---------------------------<br><br><strong>Prior version (v1.3.0, 2026-10-13).</strong> <em>M-26-15 filing layer. Corpus fact IDs unchanged. Cloudflare §2.1 September 2026 figures. Prefer concept DOI 10.5281/zenodo.19655681.<br><br></em>----------------------------</p><h2>TL;DRs for different audiences</h2><p><strong>For the SME.</strong><br>Type D KB: 10 sections, 46 <code>§N.M</code> facts, explicit Scope block, provenance footer with re-check cadence. Standards pin: FIPS 203/204/205 (13 Aug 2024), HQC (11 Mar 2025), FIPS 206 unpublished as of Oct 2026. CNSA 2.0 is category-dated, not a single 2030 blanket. CNSSP 15 paragraph 18 (§1.7) requires CNSA 2.0 in new products and services beginning 1 January 2027, phases out equipment that cannot or will not be updated by 31 December 2030, and mandates CNSA 2.0 for all protocol use by 31 December 2031, unless excepted or waived. HNDL priority is key agreement first (§3.5); authentication can lag without immediate HNDL exposure. Handshake cost is mechanism-based (kilobyte-scale ML-KEM/ML-DSA vs tens-of-bytes classical; extra RTT when payloads exceed a packet) rather than an unsourced latency percentage. Hardware refresh, not software patch, is the bottleneck for bootloader trust stores, HSMs, and RSA/ECC ASICs. Eval contract: 17 golden queries with pass and fail criteria plus 8 distractors. X1–X6 must refuse physics, QKD, vendor names, exact Q-Day, legal advice, and generic crypto tutorials. X7 and X8 must refuse an RSA-2048 break claim and any claim that other labs privately disclosed cryptography breakthroughs.</p><p><strong>For the interested layman.</strong><br>Adversaries can copy encrypted files today and wait until a large quantum computer exists to read them. The fix is already standardized (new public-key algorithms from NIST) and already showing up in browsers: by September 2026 about seven in ten browser visits to Cloudflare used a hybrid post-quantum handshake, silently. Certificates and device signatures are the slow half. The United States now requires civilian agencies to file a written migration plan by 22 October 2026. From 1 January 2027, CNSSP 15 paragraph 18 requires CNSA 2.0 in new products and services that protect users or updates, unless excepted or waived. This playbook is the operational briefing and the filing kit, not a physics lecture and not a shopping list.</p><p><strong>For the practitioner (CISO / architect).</strong><br>Own four gaps or you do not have a program: (1) hardware that cannot take larger keys (HSMs, bootloaders, ASICs); (2) handshake and certificate-chain weight on lossy links; (3) vendors who say \"quantum-safe\" without FIPS 140-3 / CAVP numbers; (4) crypto you have not found (cron, service mesh, OT, pinned agents) — generate a CBOM and diff it. Pilot hybrid X25519+ML-KEM on an internal, dual-owned, low-criticality surface; collect p50/p95/p99 handshake latency, CPU/RAM, fallback and MTU drops; write the post-mortem. RFP minimums are in §9.2–9.4. Re-check §1.4 and §2.1 every quarter.</p><p><strong>For the federal filer (M-26-15).</strong><br>Plan due 22 October 2026 to OMB and ONCD at PQC@omb.eop.gov. Use <code>Filer_Checklist.md</code> + <code>Plan_Template.md</code> (Appendix B order, nine sections, role table, funding/personnel scaffold). GAO-27-108740 (6 Oct 2026): none of 24 CFO Act agencies fully addressed inventory, funding, or testing — those three are the plan's load-bearing sections. NSS are out of M-26-15; they run CNSA 2.0 / NSPM-12. The 2027-01-01 row is a 2026-12-30 primary read of CNSSP 15 paragraph 18 (§1.7): beginning 1 January 2027, unless excepted or waived, CNSA 2.0 algorithms are required in new products and services that provide cryptographic protection for users or for updates. The v1.3.0 verified mark on the earlier wording of that row is withdrawn. Cite NIST IR 8547 as an initial public draft. Binding dates live in <code>Federal_Timeline.md</code> (EO 14412 and M-26-15 primary-read 2026-10-13). FAR proposed rule is due 19 December 2026; contractor FIPS/PQC language follows that, not this memo directly.</p><p><strong>For the RAG / AI engineer.</strong><br>Ingest <code>Corpus.md</code> whole as system context; do not mix training data when the corpus covers the question. Cite <code>§N.M</code>. Honor the Scope block: refuse X1–X6 rather than improvise. Prompt and chunking notes are in <code>INTEGRATION.md</code>. Gate on <code>evals/golden_queries.md</code> before anyone uses the advisor. The suite is 17 golden queries and 8 distractors. Golden B1 must still match the September 2026 Cloudflare split (~70% / ~15%), not the December 2025 52% figure. A4 and A5 target §1.6 and §1.7. X7 and X8 must refuse an RSA-2048 break and unnamed other-lab disclosures.</p><p><strong>For the decision maker.</strong><br>This is a dated program with hardware lead times, not a library bump. Browser key agreement is largely a default now; origin and authentication are not. Compressed internal 2029 PQ-readiness targets at Cloudflare and Google are planning inputs, not a Q-Day forecast. Federal supply-chain floors are 2030/2033 (CNSA 2.0) plus the 22 October 2026 plan filing. CNSSP 15 paragraph 18 adds 1 January 2027 for new products and services, 31 December 2030 for equipment that cannot or will not be updated, and 31 December 2031 for all protocol use, unless excepted or waived. Budget discovery and HSM/bootloader refresh first. Success is continued normality: no outage, no headline, no late harvest of long-lived secrets.</p><p><strong>For governance / procurement.</strong><br>Do not accept \"quantum-safe\" without named algorithms (ML-KEM / ML-DSA / SLH-DSA), hybrid-mode key agreement, algorithm agility without firmware replacement, a dated FIPS 203/204/205 roadmap, CBOM on request, and FIPS 140-3 plus CAVP certificate IDs. Red flags: QKD sold as PQC, missing dates, roadmap slips without explanation. M-26-15 five-phase schedule (strategy 2026–27, pilots 2027–28, prioritized key-establishment 2028–30, signatures 2031, remainder by 2035) is the civilian pacing frame; EO 14412 Sec. 4(b), imposed via OMB guidance, sets the civilian HVA and high-impact dates: key establishment by 31 Dec 2030 and digital signatures by 31 Dec 2031. National Security Systems are excluded from Sec. 4(b). The order does not impose those two dates directly, and Sec. 4(b) does not name M-26-15.</p><p>Version 1.3.1 (December 30, 2026) adds three dated primary facts (§1.6, the December 2, 2026 NSA advisory and its six actions; §1.7, CNSSP 15 paragraph 18; §1.8, EO 14412 Sec. 4(b) via OMB, excluding NSS) and corrects the Federal_Timeline 2027-01-01 row to a primary read of CNSSP 15 paragraph 18, withdrawing the v1.3.0 verified mark on the earlier wording. AI-assisted cryptanalysis remains a bounded watch item (watch reading December 30, 2026: NO TRIP); the causation grade PARTIAL-WEAK is unchanged.</p><p>Version 1.3.2 (December 31, 2026) is a fast-follow to v1.3.1. It adds one dated primary fact (§1.9, the December 30, 2026 USG Follow-Up Joint Statement on Post Quantum Cryptography, issued by ODNI, ONCD, NSA, CISA, and NIST; its named algorithm triage is carried as a government-view fact), a federal timeline row and provenance entry for it, and a golden eval query, and it corrects the citation file's fact-ID count to 46 and its author given-names to Daniyel Yaacov. No algorithm recommendation changed.</p>",
+    "notes": "<p><strong>Audience and scope.</strong> CISOs, system architects, security engineers, federal PQC plan authors, and RAG operators. Operational migration only. The corpus Scope block is authoritative: no quantum physics, no QKD, no named-product shopping, no legal opinions, no exact Q-Day date. v1.3.2 adds fact IDs §1.6 to §1.9 (46 fact IDs in the corpus). Fact §1.9 was drafted by a Sonnet pass from the CISA primary source, triaged by a Helium pass, and second-checked by a Hydrogen pass. The release mechanics were executed by a Grok agent under the author's instructions. The author made the release decisions. Scope is unchanged. AI-assisted cryptanalysis stays a bounded watch item, not a named threat driver.</p><p><strong>Files.</strong> The canonical artifact is the v1.3.2 tarball quantum-safe-migration-playbook-v1.3.2.tar.gz. Do not invent a PDF. Do not merge this bundle into a software concept. Do not touch the v1.0.0 concept 17808128 except via the existing <em>obsoletes</em> link.</p><p><strong>Citation.</strong> Concept DOI (always latest) <a href=\"https://doi.org/10.5281/zenodo.19655681\">10.5281/zenodo.19655681</a>. Version DOI <a href=\"https://doi.org/10.5281/zenodo.25827676\">10.5281/zenodo.25827676</a> (v1.3.2, 2026-12-31). Prior version <a href=\"https://doi.org/10.5281/zenodo.25819071\">10.5281/zenodo.25819071</a> (v1.3.1, 2026-12-30) is superseded. v1.3.0 remains <a href=\"https://doi.org/10.5281/zenodo.23347471\">10.5281/zenodo.23347471</a>. v1.2.0 remains <a href=\"https://doi.org/10.5281/zenodo.19655682\">10.5281/zenodo.19655682</a>. GitHub companion <a href=\"https://github.com/chokmah-me/quantum-safe-migration-playbook\">https://github.com/chokmah-me/quantum-safe-migration-playbook</a>. No OSF (none historically; none required).</p><p><strong>License.</strong> Zenodo record stays <strong>CC BY 4.0</strong> with the parent concept 19655681. The tarball <code>LICENSE</code> / <code>CITATION.cff</code> say CC-BY-SA-4.0; do not silently retitle the concept to SA. The v1.3.1 record kept CC BY 4.0.</p><p><strong>Catalog.</strong> The chokmah.me catalog should advertise concept 19655681 and version 25827676. Keep 25819071 as the v1.3.1 historical page, 23347471 as the v1.3.0 historical page, and 19655682 as the v1.2.0 historical page. This metadata edit does not change the catalog.</p>",
+    "method": "<p><strong>AI Utilization Statement</strong></p><p>v1.3.0 was produced with AI assistance under the author's direction. Muse (Meta) agents performed the primary-source research for the v1.3.0 delta — OMB Memorandum M-26-15 and Executive Order 14412 read in full — drafted the new documents (agency plan template, federal timeline, filer checklist), verified dated claims against those sources, and ran an adversarial claims trace over every load-bearing assertion in the new material before release. No assertion in the new documents rests on a single unverified secondary source where a primary source exists.</p><p>v1.3.1 (December 30, 2026) was minted from the author's written sitting decisions. The delta records second opinions from DeepSeek V4 Pro, Kimi K2.6, and Hydrogen, all run on 2026-12-03, with consensus on no practical break, causation PARTIAL-WEAK, and a v1.3.1 delta rather than a break-driven rewrite. The published text assigns fact IDs §1.6, §1.7, and §1.8, corrects the Federal_Timeline 2027-01-01 row to a primary read of CNSSP 15 paragraph 18, and leaves AI-assisted cryptanalysis as a bounded watch item (watch reading December 30, 2026: NO TRIP).</p><p>v1.3.2 (December 31, 2026) adds fact §1.9, drafted by a Sonnet pass from the CISA primary source, triaged by a Helium pass, and second-checked by a Hydrogen pass. The release mechanics were executed by a Grok agent under the author's instructions, and the landing was verified by Muse agents against the live records. The author made the release decisions.</p><p>The author set the scope and approach, made the release decisions, and is responsible for the content. AI systems are not authors of this work and bear no responsibility for it. The runtime advisor described in <code>INTEGRATION.md</code> is a separate artifact with its own attribution; this statement covers production of the playbook itself.</p>",
+    "keywords": [
+      "post-quantum cryptography",
+      "PQC",
+      "cryptographic migration",
+      "NIST FIPS 203",
+      "NIST FIPS 204",
+      "NIST FIPS 205",
+      "ML-KEM",
+      "ML-DSA",
+      "SLH-DSA",
+      "CNSA 2.0",
+      "harvest now decrypt later",
+      "HNDL",
+      "TLS 1.3",
+      "hybrid key agreement",
+      "CBOM",
+      "cryptographic bill of materials",
+      "retrieval-augmented generation",
+      "knowledge base"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "imprint_publisher": "Zenodo",
+    "communities": [
+      {
+        "identifier": "chokmah"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.19655681",
+        "relation": "isVersionOf",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.25819071",
+        "relation": "isNewVersionOf",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.17808128",
+        "relation": "obsoletes",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.6028/NIST.FIPS.203",
+        "relation": "cites",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.6028/NIST.FIPS.204",
+        "relation": "cites",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.6028/NIST.FIPS.205",
+        "relation": "cites",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.17487/RFC9846",
+        "relation": "cites",
+        "resource_type": "publication-technicalnote",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://github.com/chokmah-me/quantum-safe-migration-playbook",
+        "relation": "isSupplementedBy",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://chokmah.me/research/quantum-safe-migration-playbook-strategic-operational-guide-25827676/",
+        "relation": "isDocumentedBy",
+        "resource_type": "publication-other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/chokmah-me/quantum-safe-migration-playbook/tree/v1.3.2",
+        "relation": "isAlternateIdentifier",
+        "resource_type": "other",
+        "scheme": "url"
+      }
+    ],
+    "references": [
+      "National Institute of Standards and Technology. (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203). https://doi.org/10.6028/NIST.FIPS.203",
+      "National Institute of Standards and Technology. (2024). Module-Lattice-Based Digital Signature Standard (FIPS 204). https://doi.org/10.6028/NIST.FIPS.204",
+      "National Institute of Standards and Technology. (2024). Stateless Hash-Based Digital Signature Standard (FIPS 205). https://doi.org/10.6028/NIST.FIPS.205",
+      "National Institute of Standards and Technology. Transition to Post-Quantum Cryptography Standards (NIST IR 8547, initial public draft).",
+      "National Security Agency. Commercial National Security Algorithm Suite 2.0 (CNSA 2.0) / CNSS Policy 15 timelines.",
+      "Executive Order 14412 (2026, June 22). Securing the Nation Against Advanced Cryptographic Attacks.",
+      "Office of Management and Budget. (2026, June 24). M-26-15: Execution of the Migration to Post-Quantum Cryptography.",
+      "U.S. Government Accountability Office. (2026, October 6). GAO-27-108740 (CFO Act agency PQC inventory, funding, and testing status).",
+      "Rescorla, E. (2026, July). The Transport Layer Security (TLS) Protocol Version 1.3. RFC 9846. https://doi.org/10.17487/RFC9846",
+      "Cloudflare. Post-quantum visibility / Radar figures (December 2025 human-initiated hybrid share; September 2026 browser-generated vs origin split).",
+      "Bilar, D. Y. (2025). Quantum-Safe Migration Playbook v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.17808128",
+      "Bilar, D. Y. (2026). Quantum-Safe Migration Playbook v1.2.0. Zenodo. https://doi.org/10.5281/zenodo.19655682"
+    ]
+  }
+}
